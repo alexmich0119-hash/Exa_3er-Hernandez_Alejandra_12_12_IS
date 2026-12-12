@@ -1,0 +1,36 @@
+/* ================== PALETA DE 5 COLORES: BLANCO + 2 VERDES EXCEL + 2 ROSAS ================== */
+:root {
+    --blanco: #ffffff;
+    --verde-excel: #15803d;
+    --verde-suave: #dcfce7;
+    --rosa-suave: #fce7f3;
+    --rosa-acento: #db2777;
+}
+
+* {
+    box-sizing: border-box;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+body {
+    margin: 0;
+    background-color: var(--blanco);
+    color: var(--verde-excel);
+}
+
+.encabezado-clasico {
+    background-color: var(--verde-excel);
+    color: var(--blanco);
+    padding: 18px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.encabezado-clasico h1,
+.encabezado-clasico p {
+    margin: 0;
+    color: var(--blanco);
+}

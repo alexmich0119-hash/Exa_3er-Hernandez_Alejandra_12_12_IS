@@ -1,0 +1,65 @@
+/* ================== ESTILOS DE LOGIN ================== */
+.caja-login {
+    max-width: 440px;
+    margin: 32px auto;
+    background-color: var(--blanco);
+    border: 2px solid var(--verde-suave);
+    border-radius: 14px;
+    padding: 24px;
+    box-shadow: 0 8px 20px rgba(21, 128, 61, 0.08);
+}
+
+.caja-login h2 {
+    margin-top: 0;
+    color: var(--verde-excel);
+}
+
+.caja-login label {
+    display: block;
+    margin-top: 12px;
+    margin-bottom: 5px;
+    font-weight: 700;
+    color: var(--verde-excel);
+}
+
+.caja-login input[type="text"],
+.caja-login input[type="password"] {
+    width: 100%;
+    padding: 9px 12px;
+    border-radius: 8px;
+    border: 2px solid var(--verde-suave);
+    background-color: var(--blanco);
+    color: var(--verde-excel);
+    outline: none;
+}
+
+.caja-login input[type="text"]:focus,
+.caja-login input[type="password"]:focus {
+    border-color: var(--rosa-acento);
+}
+
+.btn-login-submit {
+    margin-top: 18px;
+    width: 100%;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 8px;
+    background-color: var(--verde-excel);
+    color: var(--blanco);
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-login-submit:hover {
+    background-color: var(--rosa-acento);
+}
+
+.aviso-login {
+    margin-top: 12px;
+    padding: 10px 12px;
+    border-radius: 8px;
+    background-color: var(--rosa-suave);
+    color: var(--rosa-acento);
+    font-weight: 600;
+}
